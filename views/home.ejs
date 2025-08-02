@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project-2</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-zinc-700 min-h-screen">
+    <!-- Form Section -->
+    <div
+      class="form max-w-xl mx-auto mt-10 bg-zinc-800 p-6 rounded-lg shadow-lg"
+    >
+      <h2 class="text-white text-2xl font-semibold mb-4">Create a New Task</h2>
+      <form action="/submit" method="POST" class="space-y-4">
+        <input
+          class="block w-full px-4 py-3 text-white text-2xl font-semibold mb-4 rounded text-black focus:outline-none focus:ring-2 focus:ring-blue-400"
+          type="text"
+          name="title"
+          placeholder="Title goes here"
+          required
+        />
+        <textarea
+          class="block w-full px-4 py-3 text-white text-2xl font-semibold mb-4 rounded text-white resize-none focus:outline-none focus:ring-2 focus:ring-blue-400"
+          name="details"
+          placeholder="Write your task details here..."
+          rows="4"
+          required
+        ></textarea>
+        <input
+          class="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 px-4 rounded cursor-pointer font-semibold transition"
+          type="submit"
+          value="Create Task"
+        />
+      </form>
+    </div>
+
+    <!-- Task Section -->
+    <div class="task p-10 flex flex-wrap justify-center gap-6 mt-10">
+      <div
+        class="w-72 hidden p-5 bg-zinc-800 rounded-lg shadow-md hover:shadow-lg transition"
+      >
+        <h1 class="text-white text-xl font-bold tracking-tight mb-2">
+          Some task goes here...
+        </h1>
+        <a class="text-blue-400 hover:underline inline-block mt-2" href="#"
+          >Read More</a
+        >
+      </div>
+
+      <div
+        class="w-72 hidden p-5 bg-zinc-800 rounded-lg shadow-md hover:shadow-lg transition"
+      >
+        <h1 class="text-white text-xl font-bold tracking-tight mb-2">
+          Some task goes here...
+        </h1>
+        <a class="text-blue-400 hover:underline inline-block mt-2" href="#"
+          >Read More</a
+        >
+      </div>
+
+      <div
+        class="w-72 hidden p-5 bg-zinc-800 rounded-lg shadow-md hover:shadow-lg transition"
+      >
+        <h1 class="text-white text-xl font-bold tracking-tight mb-2">
+          Some task goes here...
+        </h1>
+        <a class="text-blue-400 hover:underline inline-block mt-2" href="#"
+          >Read More</a
+        >
+      </div>
+      <h3 class="text-zinc-600">No Task Yet</h3>
+    </div>
+  </body>
+</html>
